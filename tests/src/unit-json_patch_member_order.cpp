@@ -105,7 +105,7 @@ class case_key
     }
 
   private:
-    std::string m_value;
+    std::string m_value{}; // NOLINT(readability-redundant-member-init): needed for GCC -Weffc++
 };
 
 // key type without operator<, so an ordered_map with this key uses find()
@@ -140,7 +140,7 @@ class no_less_key
     }
 
   private:
-    std::string m_value;
+    std::string m_value{}; // NOLINT(readability-redundant-member-init): needed for GCC -Weffc++
 };
 
 // the allocators ordered_map uses for its entries, spelled once so astyle does
